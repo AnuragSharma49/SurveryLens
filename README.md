@@ -33,7 +33,7 @@ The project explores the Stack Overflow Developer Survey 2025 dataset to underst
 Stack Overflow Developer Survey 2025.
 
 Official source:
-https://survey.stackoverflow.co/2025/
+[https://survey.stackoverflow.co/2025/](https://github.com/StackExchange/Survey/tree/main/packages/archive/2025?utm)
 
 The dataset contains responses collected from developers worldwide.
 
