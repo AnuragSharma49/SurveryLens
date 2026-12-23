@@ -6,6 +6,10 @@ SurveyLens is a Data Science project developed as part of the SkillMe 4-Week Dat
 
 The project explores the Stack Overflow Developer Survey 2025 dataset to understand developer demographics, education levels, employment categories, and professional experience.
 
+## Notebook
+
+[View Week 1 Exploration Notebook](week1_exploration.ipynb)
+
 ## Week 1 – Dataset Exploration
 
 ### Objectives
