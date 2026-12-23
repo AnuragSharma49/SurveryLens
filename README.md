@@ -41,9 +41,7 @@ SurveyLens/
 ├── data/
 │   └── survey_results_public.csv
 │
-├── notebooks/
-│   └── week1_exploration.ipynb
-│
+├── week1_exploration.ipynb
 ├── age_distribution.png
 ├── README.md
 └── requirements.txt
