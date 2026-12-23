@@ -71,6 +71,13 @@ pip install pandas numpy matplotlib seaborn jupyter
 - Bar chart visualization.
 - Key findings and observations.
 
+## Key Findings
+
+- Explored the age distribution of survey respondents.
+- Identified the most common education and employment categories.
+- Compared average work experience across age groups.
+- Visualized age and employment distributions using bar charts.
+
 ## Internship
 
 SkillMe – 4-Week Data Science Internship.
